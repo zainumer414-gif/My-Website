@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+  
+  .footer {
+  background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+  background-size: 600% 600%;
+  animation: gradientMove 10s ease infinite;
+  color: #fff;
+  padding: 40px 0 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  width: 280px;
+  margin: 20px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #ffd369;
+  text-shadow: 0 0 10px rgba(255,211,105,0.6);
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.footer-section ul li a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #ffd369;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover::after {
+  width: 100%;
+}
+
+.footer-section ul li a:hover {
+  color: #ffd369;
+}
+
+/* Fade Up Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+
+
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.2);
+}
+
+/* Overlay */
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.card:hover::after {
+    opacity: 1;
+}
+
+/* Text */
+.card-content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #fff;
+    z-index: 1;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+.card:hover .card-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    font-size: 14px;
+}
+
+/* Responsive Padding */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+}
+ 
+</style>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="Gallary.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Buffet.html">Buffet area</a></li>
+            <li><a class="dropdown-item" href="cleaning.html">Cleaning Services</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="rooms.html">Explore Our Rooms</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+              <!-- Slider -->
+<div id="carouselExampleDark" class="carousel carousel-dark slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="https://images.pexels.com/photos/14750392/pexels-photo-14750392.jpeg" class="d-block w-100" style="height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+        <h3 style="color: #ffd369;">Five Star Hotel</h3>
+        <p style="color: #ffd369;">Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg" class="d-block w-100" style="height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+         <h3 style="color:#ffffff;">Seven Star Hotel</h3>
+        <p style="color: #ffffff;">Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg" class="d-block w-100" style="height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+        <h3 style="color: #ffd369;">Ten Star Hotel</h3>
+        <p style="color: #ffd369;">Some representative placeholder content for the first slide.</p>  
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+                   <!-- Cards -->
+  <div class="Gallery mt-4" style="text-align: center ;" > 
+    <h1 class="text-warning">Our Services</h1>
+  </div>
+  <div class="gallery mt-4">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/28999498/pexels-photo-28999498.jpeg">
+        <div class="card-content">
+            <h3>EXPLORE OUR </h3>
+            <p>BUFFET AREA </p>
+            <a href="Buffet.html" class="btn btn-warning">Go somewhere</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1480523491/photo/maid-making-bed-at-the-hotel-room.jpg?s=1024x1024&w=is&k=20&c=pnItCWJqY9Cp8fUR3dZnMJ9ddhoVDVve-WFaKpkjzNE=">
+        <div class="card-content">
+            <h3>Explore our</h3>
+            <p>Cleaning service</p>
+            <a href="cleaning.html" class="btn btn-warning">Go somewhere</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://cf.bstatic.com/static/img/theme-index/bg_luxury/869918c9da63b2c5685fce05965700da5b0e6617.jpg">
+        <div class="card-content">
+            <h3>Explore our</h3>
+            <p>Room Area</p>
+            <a href="rooms.html" class="btn btn-warning">Go somewhere</a>
+        </div>
+    </div>
+
+   
+</div>
+
+
+  </div>
+</div>
+                <!-- Footer -->
+                 
+<footer class="footer mt-5">
+  <div class="footer-container">
+
+    <div class="footer-section fade-up">
+      <h3>Hotel Rooms</h3>
+      <p>
+        Luxury rooms designed for comfort and relaxation.
+        Enjoy premium services and unforgettable stays.
+      </p>
+    </div>
+
+    <div class="footer-section fade-up delay-1">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="rooms.html">Booking</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section fade-up delay-2">
+      <h4>Contact</h4>
+      <p>📍 City Center</p>
+      <p>📞 +1 234 567 890</p>
+      <p>📧 info@hotelrooms.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Hotel Rooms • Designed for Comfort</p>
+  </div>
+</footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

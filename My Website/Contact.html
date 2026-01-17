@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<style>
+.location{
+  background: linear-gradient(270deg, #0f2027, red, #2c5364);
+  animation: gradientMove 10s ease infinite;
+}
+
+          /* Footer */
+ .footer {
+  background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+  background-size: 600% 600%;
+  animation: gradientMove 10s ease infinite;
+  color: #fff;
+  padding: 40px 0 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  width: 280px;
+  margin: 20px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #ffd369;
+  text-shadow: 0 0 10px rgba(255,211,105,0.6);
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.footer-section ul li a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #ffd369;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover::after {
+  width: 100%;
+}
+
+.footer-section ul li a:hover {
+  color: #ffd369;
+}
+
+/* Fade Up Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+
+
+
+      /* Form */
+
+  .contact-section {
+  background: #f4f6f9;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.contact-info {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  height: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.contact-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h3 {
+  margin-bottom: 20px;
+  color: #0d6efd;
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+.contact-form button {
+  border-radius: 25px;
+  padding: 10px;
+  font-weight: 600;
+}
+
+</style>
+
+
+
+<body>
+       <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="Gallary.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Buffet.html">Buffet area</a></li>
+            <li><a class="dropdown-item" href="cleaning.html">Cleaning Services</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="rooms.html">Explore Our Rooms</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="location">
+<div class="image">
+<img src="https://images.pexels.com/photos/8667538/pexels-photo-8667538.jpeg" class="rounded-pill" style=" width: 100%;height: 500px; background-size: cover;">
+                        
+</div>                     
+</div>
+<div class="container contact-section mt-5">
+  <div class="row g-4">
+
+    <!-- Contact Info -->
+    <div class="col-md-5">
+      <div class="contact-info">
+        <h3>Contact Our Hotel</h3>
+        <p>We’re here to help you plan a comfortable stay.</p>
+
+        <ul>
+          <li><strong>📍 Address:</strong> 123 Beach Road, City</li>
+          <li><strong>📞 Phone:</strong> +1 234 567 890</li>
+          <li><strong>✉ Email:</strong> info@hotelstay.com</li>
+          <li><strong>🕒 Hours:</strong> 24/7 Support</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="col-md-7">
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Subject">
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</div>
+                      <!-- Footer -->
+  
+                                       
+<footer class="footer mt-5">
+  <div class="footer-container">
+
+    <div class="footer-section fade-up">
+      <h3>Hotel Rooms</h3>
+      <p>
+        Luxury rooms designed for comfort and relaxation.
+        Enjoy premium services and unforgettable stays.
+      </p>
+    </div>
+
+    <div class="footer-section fade-up delay-1">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="rooms.html">Booking</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section fade-up delay-2">
+      <h4>Contact</h4>
+      <p>📍 City Center</p>
+      <p>📞 +1 234 567 890</p>
+      <p>📧 info@hotelrooms.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Hotel Rooms • Designed for Comfort</p>
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
